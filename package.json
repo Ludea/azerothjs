@@ -16,7 +16,7 @@
     "react": "^19.1.0",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.18.1",
-    "vite": "^7.0.2",
+    "vite": "^8.0.1",
     "wdtloader": "^0.1.0"
   },
   "dependencies": {
