@@ -11,7 +11,7 @@
   "devDependencies": {
     "@eslint/js": "^9.31.0",
     "adtloader": "https://github.com/Ludea/loaders",
-    "eslint": "^9.31.0",
+    "eslint": "^10.1.0",
     "prettier": "^3.6.2",
     "react": "^19.1.0",
     "typescript": "^5.8.3",
