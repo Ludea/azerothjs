@@ -14,7 +14,7 @@
     "eslint": "^9.31.0",
     "prettier": "^3.6.2",
     "react": "^19.1.0",
-    "typescript": "^5.8.3",
+    "typescript": "^6.0.2",
     "typescript-eslint": "^8.18.1",
     "vite": "^7.0.2",
     "wdtloader": "^0.1.0"
